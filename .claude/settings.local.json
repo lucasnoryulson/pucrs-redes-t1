@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java Main udp www.example.com)"
+    ]
+  }
+}
